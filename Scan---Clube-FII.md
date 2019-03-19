@@ -6,6 +6,11 @@ Informações sobre como é feita a listagem de comentários. O TrendFII analisa
 - https://www.clubefii.com.br/comentarios_monitor?modo_filtro=true&cod=&cod_gru=0&des=&ape=&dat_ini=03/03/2019&dat_fim=03/03/2019&cod_ase=0&_=1551668607941
 - https://www.clubefii.com.br/comentarios_monitor?modo_filtro=true&cod=&cod_gru=0&des=&ape=&dat_ini=03/03/2019&dat_fim=04/03/2019&cod_ase=0&_=1551669148418
 
+
+## Nova URL para a busca de comentário em GERAL
+
+- https://www.clubefii.com.br/comentarios_monitor?cod_gru=0&num_ase=2&cod_ase=0&id_msg=&cod_main_com=&_=1553010429593
+
 ## Resposta de comentários
 Para listar as respostas em um comentário basta requisitar em: https://www.clubefii.com.br/comentario_add_realtime_ajx?add_respostas=true
 
