@@ -12,6 +12,8 @@ Informações sobre como é feita a listagem de comentários. O TrendFII analisa
 - https://www.clubefii.com.br/comentarios_monitor?cod_gru=0&num_ase=2&cod_ase=0&id_msg=&cod_main_com=&_=1553010429593
 O último parâmetro é um `timestamp JavaScript` .
 
+- https://www.clubefii.com.br/comentarios_monitor?monitor=true&id_msg=&cod_main_com=&_=1553093717719
+
 
 ## Resposta de comentários
 Para listar as respostas em um comentário basta requisitar em: https://www.clubefii.com.br/comentario_add_realtime_ajx?add_respostas=true
