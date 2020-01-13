@@ -1,5 +1,7 @@
 # Links importantes
 
+- http://www.cvm.gov.br/menu/regulados/fundos/consultas/fundos.html
+
 - https://fnet.bmfbovespa.com.br/fnet/publico/abrirGerenciadorDocumentosCVM?cnpjFundo=26499833000132#
 
 - https://cvmweb.cvm.gov.br/swb/default.asp?sg_sistema=fundosreg
